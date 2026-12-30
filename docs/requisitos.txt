@@ -1,0 +1,1 @@
+Requito: Calcular la nota final, se aprueba con mininmo 3.0
